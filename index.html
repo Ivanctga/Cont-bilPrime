@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Contábil Prime — Escritório de contabilidade especializado. Abertura de empresa, planejamento tributário e consultoria fiscal para o seu negócio crescer com segurança." />
+  <title>Contábil Prime | Contabilidade Estratégica para Empresas</title>
+
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="shortcut icon" href="assets/img/logo.png" type="image/x-icon">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <!-- ========================================
+       HEADER / NAVEGAÇÃO
+  ======================================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+
+      <!-- Logo -->
+      <a href="#inicio" class="logo" aria-label="Contábil Prime">
+        <!-- <span class="logo__icon"><i class="fa-solid fa-landmark"></i></span> -->
+        <img src="assets/img/logo.png" alt="Contábil Prime" class="logo__icon">
+        <span class="logo__text">Contábil<strong>Prime</strong></span>
+      </a>
+
+      <!-- Nav Desktop -->
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#diferenciais" class="nav__link">Diferenciais</a></li>
+          <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li><a href="blog.html" class="nav__link">Blog</a></li>
+          <li><a href="#contato" class="nav__link nav__link--cta">Fale conosco</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Menu mobile">
+        <ul class="mobile-menu__list">
+          <li><a href="#sobre" class="mobile-menu__link">Sobre</a></li>
+          <li><a href="#servicos" class="mobile-menu__link">Serviços</a></li>
+          <li><a href="#diferenciais" class="mobile-menu__link">Diferenciais</a></li>
+          <li><a href="#depoimentos" class="mobile-menu__link">Depoimentos</a></li>
+          <li><a href="blog.html" class="mobile-menu__link">Blog</a></li>
+          <li><a href="#contato" class="mobile-menu__link mobile-menu__link--cta">Fale conosco</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========================================
+         HERO SECTION
+    ======================================== -->
+    <section class="hero" id="inicio" aria-label="Apresentação">
+      <!-- Vídeo de Fundo -->
+      <video class="hero__video-bg" autoplay loop muted playsinline aria-hidden="true">
+        <source src="assets/video/video.mp4" type="video/mp4">
+      </video>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+
+          <!-- Badge de autoridade -->
+          <div class="hero__badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>+15 anos cuidando do patrimônio de empresas</span>
+          </div>
+
+          <h1 class="hero__headline">
+            Sua empresa merece uma <em>contabilidade que faz a diferença</em>
+          </h1>
+
+          <p class="hero__sub">
+            Não somos apenas um escritório contábil. Somos o parceiro estratégico que vai reduzir seus impostos, blindar
+            seu negócio e abrir o caminho para o crescimento — com segurança e transparência total.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary">
+              <i class="fa-solid fa-comments"></i>
+              Fale com um especialista
+            </a>
+            <a href="#servicos" class="btn btn--ghost">
+              Ver nossos serviços
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__number">+500</span>
+            <span class="stat__label">Empresas atendidas</span>
+          </div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat__number">98%</span>
+            <span class="stat__label">Clientes satisfeitos</span>
+          </div>
+          <div class="stat__divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat__number">R$ 12M+</span>
+            <span class="stat__label">Economia fiscal gerada</span>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <!-- Scroll indicator -->
+      <a href="#sobre" class="scroll-indicator" aria-label="Rolar para baixo">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ========================================
+         SOBRE
+    ======================================== -->
+    <section class="sobre" id="sobre" aria-label="Sobre o escritório">
+      <div class="container sobre__inner">
+
+        <div class="sobre__visual" aria-hidden="true">
+          <div class="sobre__img-wrap">
+            <img src="assets/img/sobre.jpg" alt="Sobre a Contábil Prime" loading="lazy">
+          </div>
+          <div class="sobre__badge-float">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <strong>CRC Certificado</strong>
+              <span>Minas Gerais</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sobre__content">
+          <p class="section-tag">Quem somos</p>
+          <h2 class="section-title">Contabilidade com propósito, <span class="highlight">não apenas com números</span>
+          </h2>
+
+          <p class="sobre__text">
+            Fundada em 2009, a <strong>Contábil Prime</strong> nasceu de uma convicção simples: toda empresa, grande ou
+            pequena, merece uma assessoria contábil que vá além do cumprimento de obrigações.
+          </p>
+          <p class="sobre__text">
+            Nossa equipe de contadores, advogados tributaristas e consultores fiscais trabalha de forma integrada para
+            que você pague apenas o que é justo — e invista o restante no crescimento real do seu negócio.
+          </p>
+
+          <div class="sobre__pillars">
+            <div class="pillar">
+              <i class="fa-solid fa-magnifying-glass-chart pillar__icon"></i>
+              <div>
+                <strong>Diagnóstico completo</strong>
+                <span>Analisamos toda a estrutura fiscal e societária antes de qualquer recomendação.</span>
+              </div>
+            </div>
+            <div class="pillar">
+              <i class="fa-solid fa-handshake pillar__icon"></i>
+              <div>
+                <strong>Parceria de longo prazo</strong>
+                <span>Não somos fornecedores. Somos o parceiro que acompanha cada fase da sua empresa.</span>
+              </div>
+            </div>
+            <div class="pillar">
+              <i class="fa-solid fa-lock pillar__icon"></i>
+              <div>
+                <strong>Sigilo absoluto</strong>
+                <span>Sua empresa e seus dados estão protegidos com os mais altos padrões de segurança.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================
+         SERVIÇOS
+    ======================================== -->
+    <section class="servicos" id="servicos" aria-label="Nossos serviços">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">O que fazemos</p>
+          <h2 class="section-title">Soluções completas para <span class="highlight">cada fase da sua empresa</span></h2>
+          <p class="section-sub">Do nascimento ao crescimento do seu negócio, temos o serviço certo para cada momento.
+          </p>
+        </div>
+
+        <div class="servicos__grid">
+
+          <article class="servico-card">
+            <div class="servico-card__img-wrap">
+              <img src="assets/img/servicos-mei.jpg" alt="Abertura de Empresas" loading="lazy">
+              <div class="servico-card__img-overlay"></div>
+            </div>
+            <div class="servico-card__content">
+              <div class="servico-card__icon-wrap">
+                <i class="fa-solid fa-building-circle-check"></i>
+              </div>
+              <h3 class="servico-card__title">Abertura de Empresas</h3>
+              <p class="servico-card__desc">Abertura de MEI, ME, Ltda e S/A com o regime tributário mais vantajoso para o
+                seu negócio. Processo 100% digital em até 72h.</p>
+              <ul class="servico-card__list">
+                <li><i class="fa-solid fa-check"></i> Escolha do CNAE ideal</li>
+                <li><i class="fa-solid fa-check"></i> Registro na Junta Comercial</li>
+                <li><i class="fa-solid fa-check"></i> Inscrição Estadual e Municipal</li>
+              </ul>
+              <a href="#contato" class="servico-card__link">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="servico-card servico-card--featured">
+            <div class="servico-card__badge">Mais procurado</div>
+            <div class="servico-card__img-wrap">
+              <img src="assets/img/servicos-contab.jpg" alt="Contabilidade Empresarial" loading="lazy">
+              <div class="servico-card__img-overlay"></div>
+            </div>
+            <div class="servico-card__content">
+              <div class="servico-card__icon-wrap">
+                <i class="fa-solid fa-calculator"></i>
+              </div>
+              <h3 class="servico-card__title">Contabilidade Empresarial</h3>
+              <p class="servico-card__desc">Escrituração contábil, balanços, DRE e todas as obrigações acessórias
+                entregues no prazo — sem surpresas e sem multas.</p>
+              <ul class="servico-card__list">
+                <li><i class="fa-solid fa-check"></i> Folha de pagamento e eSocial</li>
+                <li><i class="fa-solid fa-check"></i> SPED Contábil e Fiscal</li>
+                <li><i class="fa-solid fa-check"></i> Demonstrações financeiras</li>
+              </ul>
+              <a href="#contato" class="servico-card__link">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="servico-card">
+            <div class="servico-card__img-wrap">
+              <img src="assets/img/servicos-fiscal.jpg" alt="Consultoria Fiscal" loading="lazy">
+              <div class="servico-card__img-overlay"></div>
+            </div>
+            <div class="servico-card__content">
+              <div class="servico-card__icon-wrap">
+                <i class="fa-solid fa-scale-balanced"></i>
+              </div>
+              <h3 class="servico-card__title">Consultoria Fiscal</h3>
+              <p class="servico-card__desc">Análise profunda da sua carga tributária atual e identificação de
+                oportunidades legais para reduzir impostos de forma segura e definitiva.</p>
+              <ul class="servico-card__list">
+                <li><i class="fa-solid fa-check"></i> Revisão de tributos pagos a maior</li>
+                <li><i class="fa-solid fa-check"></i> Recuperação de créditos fiscais</li>
+                <li><i class="fa-solid fa-check"></i> Relatório executivo mensal</li>
+              </ul>
+              <a href="#contato" class="servico-card__link">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="servico-card">
+            <div class="servico-card__img-wrap">
+              <img src="assets/img/servicos-tribut.jpg" alt="Planejamento Tributário" loading="lazy">
+              <div class="servico-card__img-overlay"></div>
+            </div>
+            <div class="servico-card__content">
+              <div class="servico-card__icon-wrap">
+                <i class="fa-solid fa-chart-pie"></i>
+              </div>
+              <h3 class="servico-card__title">Planejamento Tributário</h3>
+              <p class="servico-card__desc">Estrutura o seu negócio para pagar menos imposto legalmente. Muitas empresas
+                pagam até 40% a mais do que deveriam — sem saber.</p>
+              <ul class="servico-card__list">
+                <li><i class="fa-solid fa-check"></i> Escolha do regime ideal</li>
+                <li><i class="fa-solid fa-check"></i> Holding patrimonial</li>
+                <li><i class="fa-solid fa-check"></i> Simulações comparativas</li>
+              </ul>
+              <a href="#contato" class="servico-card__link">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="servico-card">
+            <div class="servico-card__img-wrap">
+              <img src="assets/img/servicos-cnpj.jpg" alt="Regularização de CNPJ" loading="lazy">
+              <div class="servico-card__img-overlay"></div>
+            </div>
+            <div class="servico-card__content">
+              <div class="servico-card__icon-wrap">
+                <i class="fa-solid fa-file-circle-check"></i>
+              </div>
+              <h3 class="servico-card__title">Regularização de CNPJ</h3>
+              <p class="servico-card__desc">Empresa com débitos, pendências ou certidões negativas? Resolvemos a situação
+                fiscal da sua empresa do início ao fim, com total segurança.</p>
+              <ul class="servico-card__list">
+                <li><i class="fa-solid fa-check"></i> Regularização junto à Receita Federal</li>
+                <li><i class="fa-solid fa-check"></i> Parcelamento de dívidas (PERT)</li>
+                <li><i class="fa-solid fa-check"></i> Emissão de certidões negativas</li>
+              </ul>
+              <a href="#contato" class="servico-card__link">Saiba mais <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- CTA Card -->
+          <article class="servico-card servico-card--cta">
+            <i class="fa-solid fa-circle-question fa-2x"></i>
+            <h3>Não encontrou o que precisa?</h3>
+            <p>Fale com nossos especialistas. Cada empresa é única e temos a solução certa para você.</p>
+            <a href="#contato" class="btn btn--primary btn--sm">Consulta gratuita</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         DIFERENCIAIS
+    ======================================== -->
+    <section class="diferenciais" id="diferenciais" aria-label="Nossos diferenciais">
+      <div class="diferenciais__bg" aria-hidden="true"></div>
+      <div class="container">
+
+        <div class="section-header section-header--light">
+          <p class="section-tag section-tag--light">Por que nos escolher</p>
+          <h2 class="section-title section-title--light">O que nos torna <span class="highlight-gold">diferentes de
+              todos os outros</span></h2>
+        </div>
+
+        <div class="diferenciais__grid">
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h3>Atendimento Dedicado</h3>
+            <p>Você tem um contador exclusivo. Não um call center, não um ticket. Uma pessoa real que conhece o seu
+              negócio pelo nome.</p>
+          </div>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3>Agilidade Real</h3>
+            <p>Respostas em até 4 horas úteis. Documentos entregues com antecedência. Nada de correrias de última hora.
+            </p>
+          </div>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+            <h3>Transparência Total</h3>
+            <p>Você acompanha tudo em tempo real. Relatórios claros, linguagem simples e zero letras miúdas.</p>
+          </div>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3>Tecnologia de Ponta</h3>
+            <p>Sistemas integrados com a Receita Federal, assinatura digital e portal do cliente para acesso 24h aos
+              seus documentos.</p>
+          </div>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3>Equipe Especializada</h3>
+            <p>Contadores CRC ativos, advogados tributaristas e consultores com especialização em PMEs e grandes
+              empresas.</p>
+          </div>
+
+          <div class="diferencial-item">
+            <div class="diferencial-item__icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Zero Risco de Multas</h3>
+            <p>Nossa garantia: se houver qualquer erro por nossa responsabilidade, arcamos com 100% dos custos de
+              regularização.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         DEPOIMENTOS
+    ======================================== -->
+    <section class="depoimentos" id="depoimentos" aria-label="Depoimentos de clientes">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Prova social</p>
+          <h2 class="section-title">Quem já escolheu a <span class="highlight">Contábil Prime</span> não volta atrás
+          </h2>
+        </div>
+
+        <!-- Swiper Container -->
+        <div class="swiper depoimentos-swiper">
+          <div class="swiper-wrapper">
+
+            <blockquote class="swiper-slide depoimento-card">
+              <div class="depoimento-card__stars" aria-label="5 estrelas">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="depoimento-card__text">"Troquei de escritório contábil 3 vezes antes de chegar à Contábil Prime. A
+                diferença é gritante. Em 4 meses, já reduziram minha carga tributária em R$ 1.800 por mês. Isso é dinheiro
+                real no meu bolso."</p>
+              <footer class="depoimento-card__author">
+                <div class="depoimento-card__avatar" aria-hidden="true">
+                  <span>RC</span>
+                </div>
+                <div>
+                  <strong>Ricardo Carvalho</strong>
+                  <span>Proprietário — RC Materiais Elétricos</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="swiper-slide depoimento-card depoimento-card--featured">
+              <div class="depoimento-card__stars" aria-label="5 estrelas">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="depoimento-card__text">"Abri minha empresa do zero com a equipe da Contábil Prime. Além de
+                cuidarem de toda a burocracia, me explicaram cada decisão de forma clara. Nunca me senti no escuro. Hoje,
+                dois anos depois, meu negócio só cresce."</p>
+              <footer class="depoimento-card__author">
+                <div class="depoimento-card__avatar depoimento-card__avatar--gold" aria-hidden="true">
+                  <span>AP</span>
+                </div>
+                <div>
+                  <strong>Ana Paula Ferreira</strong>
+                  <span>Fundadora — Studio AP Design</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="swiper-slide depoimento-card">
+              <div class="depoimento-card__stars" aria-label="5 estrelas">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="depoimento-card__text">"Minha empresa estava com débitos na Receita Federal e eu não sabia o que
+                fazer. Em menos de 60 dias, a Contábil Prime regularizou tudo, negociou parcelamento e eu finalmente
+                consegui emitir a certidão negativa. Salvaram meu negócio."</p>
+              <footer class="depoimento-card__author">
+                <div class="depoimento-card__avatar" aria-hidden="true">
+                  <span>MO</span>
+                </div>
+                <div>
+                  <strong>Marcelo Oliveira</strong>
+                  <span>Diretor — MO Engenharia e Construção</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="swiper-slide depoimento-card">
+              <div class="depoimento-card__stars" aria-label="5 estrelas">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="depoimento-card__text">"O atendimento deles é incomparável. Tenho WhatsApp direto com meu
+                contador, que me responde rápido e sempre com clareza. Nunca mais perdi um prazo. Recomendo para qualquer
+                empresário que quer paz de espírito."</p>
+              <footer class="depoimento-card__author">
+                <div class="depoimento-card__avatar" aria-hidden="true">
+                  <span>LS</span>
+                </div>
+                <div>
+                  <strong>Larissa Santos</strong>
+                  <span>Sócia — Clínica Bem Viver</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="swiper-slide depoimento-card">
+              <div class="depoimento-card__stars" aria-label="5 estrelas">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="depoimento-card__text">"Fiz o planejamento tributário com eles antes de expandir minha operação. A
+                estrutura que montaram me economizou mais de R$ 80 mil só no primeiro ano. Investimento que se paga muitas
+                vezes."</p>
+              <footer class="depoimento-card__author">
+                <div class="depoimento-card__avatar" aria-hidden="true">
+                  <span>GT</span>
+                </div>
+                <div>
+                  <strong>Gustavo Teixeira</strong>
+                  <span>CEO — Grupo Teixeira Agro</span>
+                </div>
+              </footer>
+            </blockquote>
+
+          </div>
+
+          <!-- Paginação do Swiper -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         CTA INTERMEDIÁRIO
+    ======================================== -->
+    <section class="cta-section" aria-label="Chamada para ação">
+      <div class="cta-section__bg" aria-hidden="true"></div>
+      <div class="container cta-section__inner">
+        <div class="cta-section__content">
+          <p class="cta-section__tag"><i class="fa-solid fa-clock"></i> Vagas limitadas este mês</p>
+          <h2 class="cta-section__title">Pronto para pagar menos imposto e crescer com segurança?</h2>
+          <p class="cta-section__sub">Nossa agenda para novos clientes tem <strong>apenas 8 vagas por mês</strong>.
+            Garantia de atendimento personalizado. Garante a sua agora.</p>
+          <div class="cta-section__actions">
+            <a href="#contato" class="btn btn--gold btn--lg">
+              <i class="fa-brands fa-whatsapp"></i>
+              Quero minha vaga gratuita
+            </a>
+            <span class="cta-section__reassurance">
+              <i class="fa-solid fa-lock"></i> Sem compromisso. Consulta 100% gratuita.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         CONTATO
+    ======================================== -->
+    <section class="contato" id="contato" aria-label="Entre em contato">
+      <div class="container contato__inner">
+
+        <!-- Info lateral -->
+        <div class="contato__info">
+          <p class="section-tag">Fale conosco</p>
+          <h2 class="section-title">Vamos conversar sobre <span class="highlight">o futuro do seu negócio</span></h2>
+          <p class="contato__sub">Preencha o formulário e um de nossos especialistas entrará em contato em até <strong>2
+              horas úteis</strong>.</p>
+
+          <div class="contato__channels">
+            <a href="tel:+553133000000" class="contato__channel">
+              <div class="contato__channel-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <strong>Telefone / WhatsApp</strong>
+                <span>(31) 3300-0000</span>
+              </div>
+            </a>
+            <a href="mailto:contato@contabilprime.com.br" class="contato__channel">
+              <div class="contato__channel-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <strong>E-mail</strong>
+                <span>contato@contabilprime.com.br</span>
+              </div>
+            </a>
+            <div class="contato__channel">
+              <div class="contato__channel-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <strong>Endereço</strong>
+                <span>Av. do Contorno, 1.234 — Funcionários, BH/MG</span>
+              </div>
+            </div>
+            <div class="contato__channel">
+              <div class="contato__channel-icon">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <strong>Horário</strong>
+                <span>Segunda a Sexta, 8h às 18h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário -->
+        <div class="contato__form-wrap">
+          <form class="contato-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nome">Nome completo *</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
+              <span class="form-error" id="nome-error" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+                <span class="form-error" id="email-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="telefone">Telefone *</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required />
+                <span class="form-error" id="telefone-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="servico">Serviço de interesse</label>
+              <select id="servico" name="servico">
+                <option value="">Selecione um serviço</option>
+                <option>Abertura de empresa</option>
+                <option>Contabilidade empresarial</option>
+                <option>Consultoria fiscal</option>
+                <option>Planejamento tributário</option>
+                <option>Regularização de CNPJ</option>
+                <option>Outro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea id="mensagem" name="mensagem" rows="4"
+                placeholder="Conte brevemente sobre sua empresa e o que você precisa..." required></textarea>
+              <span class="form-error" id="mensagem-error" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+              <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Enviar mensagem</span>
+              <span class="btn-loading" aria-hidden="true"><i class="fa-solid fa-circle-notch fa-spin"></i>
+                Enviando...</span>
+            </button>
+
+            <!-- Feedback de envio -->
+            <div class="form-feedback form-feedback--success" id="formSuccess" role="status" aria-live="polite">
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <strong>Mensagem enviada com sucesso!</strong>
+                <p>Nossa equipe entrará em contato em até 2 horas úteis. Obrigado pela confiança!</p>
+              </div>
+            </div>
+
+            <div class="form-feedback form-feedback--error" id="formError" role="alert" aria-live="assertive">
+              <i class="fa-solid fa-circle-exclamation"></i>
+              <div>
+                <strong>Ops! Algo deu errado.</strong>
+                <p>Por favor, verifique os campos e tente novamente.</p>
+              </div>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       RODAPÉ
+  ======================================== -->
+  <footer class="footer" aria-label="Rodapé">
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#inicio" class="logo logo--light" aria-label="Contábil Prime">
+            <img src="assets/img/logo.png" alt="Contábil Prime" class="logo__icon">
+            <span class="logo__text">Contábil<strong>Prime</strong></span>
+          </a>
+          <p class="footer__brand-desc">Contabilidade estratégica para empresas que buscam crescimento com segurança e
+            eficiência fiscal.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="WhatsApp" class="social-link social-link--wa"><i
+                class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Links Rápidos -->
+        <nav class="footer__nav" aria-label="Links rápidos">
+          <h4 class="footer__nav-title">Links rápidos</h4>
+          <ul>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- Serviços -->
+        <nav class="footer__nav" aria-label="Serviços">
+          <h4 class="footer__nav-title">Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Abertura de empresas</a></li>
+            <li><a href="#servicos">Contabilidade empresarial</a></li>
+            <li><a href="#servicos">Consultoria fiscal</a></li>
+            <li><a href="#servicos">Planejamento tributário</a></li>
+            <li><a href="#servicos">Regularização de CNPJ</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contato -->
+        <div class="footer__contact">
+          <h4 class="footer__nav-title">Contato</h4>
+          <address>
+            <p><i class="fa-solid fa-location-dot"></i> Av. do Contorno, 1.234<br>Funcionários, BH/MG — 30110-000</p>
+            <p><i class="fa-solid fa-phone"></i> <a href="tel:+553133000000">(31) 3300-0000</a></p>
+            <p><i class="fa-solid fa-envelope"></i> <a
+                href="mailto:contato@contabilprime.com.br">contato@contabilprime.com.br</a></p>
+            <p><i class="fa-solid fa-clock"></i> Seg–Sex: 8h às 18h</p>
+          </address>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2024 Contábil Prime. Todos os direitos reservados.</p>
+        <p>CRC/MG — 123456/O-1 | Desenvolvido com <i class="fa-solid fa-heart" aria-label="amor"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/553133000000" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+    aria-label="Fale conosco pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float__tooltip">Fale conosco!</span>
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Script -->
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>

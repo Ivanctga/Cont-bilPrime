@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Blog da Contábil Prime — Conteúdo educativo sobre contabilidade, impostos, abertura de empresa e planejamento tributário para empresários e empreendedores." />
+  <meta name="keywords"
+    content="contabilidade, como pagar menos imposto, MEI, ME, abertura de empresa, planejamento tributário, CNPJ" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Blog | Contábil Prime" />
+  <meta property="og:description"
+    content="Dicas, guias e estratégias contábeis para o seu negócio crescer com segurança e pagar menos impostos." />
+  <meta property="og:type" content="website" />
+
+  <title>Blog | Contábil Prime — Conteúdo Educativo para Empresários</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="shortcut icon" href="assets/img/logo.png" type="image/x-icon">
+
+  <!-- Stylesheets: global + exclusivo do blog -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/blog.css" />
+</head>
+
+<body>
+
+  <!-- ========================================
+       HEADER / NAVEGAÇÃO (idêntico ao index)
+  ======================================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+
+      <a href="index.html" class="logo" aria-label="Contábil Prime">
+        <img src="assets/img/logo.png" alt="Contábil Prime" class="logo__icon">
+        <span class="logo__text">Contábil<strong>Prime</strong></span>
+      </a>
+
+      <!-- Nav Desktop -->
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="index.html#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="index.html#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="index.html#diferenciais" class="nav__link">Diferenciais</a></li>
+          <li><a href="index.html#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li><a href="blog.html" class="nav__link nav__link--active" aria-current="page">Blog</a></li>
+          <li><a href="index.html#contato" class="nav__link nav__link--cta">Fale conosco</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Menu mobile">
+        <ul class="mobile-menu__list">
+          <li><a href="index.html#sobre" class="mobile-menu__link">Sobre</a></li>
+          <li><a href="index.html#servicos" class="mobile-menu__link">Serviços</a></li>
+          <li><a href="index.html#diferenciais" class="mobile-menu__link">Diferenciais</a></li>
+          <li><a href="index.html#depoimentos" class="mobile-menu__link">Depoimentos</a></li>
+          <li><a href="blog.html" class="mobile-menu__link">Blog</a></li>
+          <li><a href="index.html#contato" class="mobile-menu__link mobile-menu__link--cta">Fale conosco</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========================================
+         HERO DO BLOG
+    ======================================== -->
+    <section class="blog-hero" aria-label="Blog">
+      <!-- Vídeo de Fundo -->
+      <video class="blog-hero__video" autoplay loop muted playsinline aria-hidden="true">
+        <source src="assets/video/video.mp4" type="video/mp4">
+      </video>
+      <div class="blog-hero__overlay" aria-hidden="true"></div>
+
+      <div class="blog-hero__inner container">
+        <div class="blog-hero__tag">
+          <i class="fa-solid fa-book-open"></i>
+          Conteúdo Educativo
+        </div>
+        <h1 class="blog-hero__title">
+          Conhecimento que <em>vale dinheiro</em> para o seu negócio
+        </h1>
+        <p class="blog-hero__sub">
+          Artigos, guias e estratégias contábeis escritos por especialistas — para você tomar decisões mais inteligentes
+          e pagar menos impostos.
+        </p>
+
+        <!-- Barra de busca -->
+        <div class="blog-search" role="search">
+          <input type="search" class="blog-search__input" placeholder="Buscar artigos, dicas, termos contábeis..."
+            aria-label="Buscar artigos" id="blogSearch" />
+          <button class="blog-search__btn" aria-label="Buscar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Stats strip ── -->
+    <div class="blog-stats">
+      <div class="container blog-stats__inner">
+        <div class="blog-stat">
+          <i class="fa-solid fa-newspaper"></i>
+          <span><strong>24</strong> artigos publicados</span>
+        </div>
+        <div class="blog-stat">
+          <i class="fa-solid fa-users"></i>
+          <span><strong>+3.200</strong> leitores mensais</span>
+        </div>
+        <div class="blog-stat">
+          <i class="fa-solid fa-star"></i>
+          <span>Conteúdo <strong>verificado por especialistas</strong></span>
+        </div>
+        <div class="blog-stat">
+          <i class="fa-solid fa-rotate"></i>
+          <span>Atualizado <strong>semanalmente</strong></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Filtros de categoria ── -->
+    <div class="blog-filters" id="blogFilters">
+      <div class="container blog-filters__inner">
+        <span class="blog-filters__label">Filtrar:</span>
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="tributario">Tributário</button>
+        <button class="filter-btn" data-filter="abertura">Abertura de empresa</button>
+        <button class="filter-btn" data-filter="gestao">Gestão financeira</button>
+        <button class="filter-btn" data-filter="mei">MEI & ME</button>
+        <button class="filter-btn" data-filter="planejamento">Planejamento</button>
+      </div>
+    </div>
+
+    <!-- ========================================
+         CONTEÚDO PRINCIPAL
+    ======================================== -->
+    <section class="blog-main" aria-label="Artigos do blog">
+      <div class="container blog-main__inner">
+
+        <!-- ── Coluna de posts ── -->
+        <div class="blog-content">
+
+          <!-- POST EM DESTAQUE -->
+          <article class="blog-featured reveal" data-category="tributario" aria-label="Post em destaque">
+            <div class="blog-featured__visual" aria-hidden="true">
+              <img
+                src="assets/img/blog-irpf.jpg"
+                alt="Planejamento Tributário - Gráficos Financeiros"
+                loading="eager"
+                class="blog-featured__img"
+              >
+              <div class="blog-featured__visual-badge">Em Destaque</div>
+            </div>
+            <div class="blog-featured__content">
+              <span class="blog-featured__category">
+                <i class="fa-solid fa-tag"></i> Planejamento Tributário
+              </span>
+              <h2 class="blog-featured__title">
+                Como pagar menos imposto legalmente: o guia completo para empresários
+              </h2>
+              <div class="blog-featured__meta">
+                <span><i class="fa-regular fa-calendar"></i> 15 jan. 2025</span>
+                <span><i class="fa-regular fa-clock"></i> 8 min de leitura</span>
+                <span><i class="fa-regular fa-eye"></i> 1.240 leituras</span>
+              </div>
+              <p class="blog-featured__excerpt">
+                Sabia que muitas empresas pagam até 35% a mais de impostos do que deveriam? A boa notícia é que existe
+                uma saída legal, estratégica e totalmente segura. Neste guia completo, você vai entender como estruturar
+                seu negócio para pagar apenas o que é justo — e investir o restante no crescimento da empresa.
+              </p>
+              <div class="blog-featured__footer">
+                <button class="btn btn--primary btn--sm" onclick="openArticle('imposto')">
+                  Ler artigo completo <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- GRID DE POSTS -->
+          <div class="posts-grid" id="postsGrid">
+
+            <!-- POST 2 -->
+            <article class="post-card reveal reveal-delay-1" data-category="mei" aria-label="Artigo: MEI ou ME">
+              <div class="post-card__thumb">
+                <img
+                  src="assets/img/blog-mei1.jpg"
+                  alt="MEI e ME - Abertura de Empresa"
+                  loading="lazy"
+                  class="post-card__thumb-img"
+                >
+                <div class="post-card__thumb-overlay"></div>
+                <span class="post-card__thumb-badge">MEI & ME</span>
+                <span class="post-card__thumb-read"><i class="fa-regular fa-clock"></i> 6 min</span>
+              </div>
+              <div class="post-card__body">
+                <div class="post-tags">
+                  <span class="post-tag post-tag--mei">MEI</span>
+                  <span class="post-tag post-tag--abertura">Abertura</span>
+                </div>
+                <h3 class="post-card__title">MEI ou ME: qual é o melhor formato para o seu negócio?</h3>
+                <p class="post-card__excerpt">
+                  MEI e ME parecem similares, mas as diferenças são enormes — e escolher errado pode custar caro.
+                  Descubra qual formato se encaixa no seu faturamento, atividade e planos de crescimento.
+                </p>
+                <div class="post-card__footer">
+                  <div class="post-card__author">
+                    <div class="post-card__avatar">JR</div>
+                    <span class="post-card__author-name">João Ricardo</span>
+                  </div>
+                  <button class="post-card__link" onclick="openArticle('mei')">
+                    Ler mais <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- POST 3 -->
+            <article class="post-card reveal reveal-delay-2" data-category="abertura"
+              aria-label="Artigo: abrir empresa">
+              <div class="post-card__thumb">
+                <img
+                  src="assets/img/blog-cnpj.jpg"
+                  alt="Abertura de Empresa - Documentos e Contratos"
+                  loading="lazy"
+                  class="post-card__thumb-img"
+                >
+                <div class="post-card__thumb-overlay"></div>
+                <span class="post-card__thumb-badge">Abertura</span>
+                <span class="post-card__thumb-read"><i class="fa-regular fa-clock"></i> 7 min</span>
+              </div>
+              <div class="post-card__body">
+                <div class="post-tags">
+                  <span class="post-tag post-tag--abertura">Abertura</span>
+                  <span class="post-tag post-tag--cnpj">CNPJ</span>
+                </div>
+                <h3 class="post-card__title">Passo a passo para abrir empresa em 2025: tudo que você precisa saber</h3>
+                <p class="post-card__excerpt">
+                  Abrir uma empresa pode parecer complicado, mas com o processo correto é simples e rápido. Veja o
+                  roteiro completo — do registro na Junta Comercial até a primeira nota fiscal.
+                </p>
+                <div class="post-card__footer">
+                  <div class="post-card__author">
+                    <div class="post-card__avatar">CM</div>
+                    <span class="post-card__author-name">Carla Moura</span>
+                  </div>
+                  <button class="post-card__link" onclick="openArticle('abertura')">
+                    Ler mais <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- POST 4 -->
+            <article class="post-card reveal reveal-delay-3" data-category="tributario"
+              aria-label="Artigo: Simples Nacional">
+              <div class="post-card__thumb">
+                <img
+                  src="assets/img/blog-simples.jpg"
+                  alt="Regimes Tributários - Gráficos e Análise"
+                  loading="lazy"
+                  class="post-card__thumb-img"
+                >
+                <div class="post-card__thumb-overlay"></div>
+                <span class="post-card__thumb-badge">Tributário</span>
+                <span class="post-card__thumb-read"><i class="fa-regular fa-clock"></i> 5 min</span>
+              </div>
+              <div class="post-card__body">
+                <div class="post-tags">
+                  <span class="post-tag post-tag--tributario">Tributário</span>
+                  <span class="post-tag post-tag--gestao">Gestão</span>
+                </div>
+                <h3 class="post-card__title">Simples Nacional, Lucro Presumido ou Lucro Real: qual regime vale mais a
+                  pena?</h3>
+                <p class="post-card__excerpt">
+                  Muitas empresas pagam impostos no regime errado sem saber. Uma análise simples pode revelar uma
+                  economia de R$ 20 mil ou mais por ano. Saiba como comparar.
+                </p>
+                <div class="post-card__footer">
+                  <div class="post-card__author">
+                    <div class="post-card__avatar">FS</div>
+                    <span class="post-card__author-name">Felipe Santos</span>
+                  </div>
+                  <button class="post-card__link" onclick="openArticle('regime')">
+                    Ler mais <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- POST 5 -->
+            <article class="post-card reveal reveal-delay-4" data-category="planejamento" aria-label="Artigo: Holding">
+              <div class="post-card__thumb">
+                <img
+                  src="assets/img/blog-holding.jpg"
+                  alt="Holding - Planejamento Patrimonial"
+                  loading="lazy"
+                  class="post-card__thumb-img"
+                >
+                <div class="post-card__thumb-overlay"></div>
+                <span class="post-card__thumb-badge">Planejamento</span>
+                <span class="post-card__thumb-read"><i class="fa-regular fa-clock"></i> 9 min</span>
+              </div>
+              <div class="post-card__body">
+                <div class="post-tags">
+                  <span class="post-tag post-tag--tributario">Planejamento</span>
+                </div>
+                <h3 class="post-card__title">O que é uma holding e por que os empresários inteligentes estão criando uma
+                </h3>
+                <p class="post-card__excerpt">
+                  Holding não é coisa só de grande empresa. Qualquer empresário com patrimônio ou múltipios negócios
+                  pode se beneficiar enormemente dessa estrutura. Entenda como funciona.
+                </p>
+                <div class="post-card__footer">
+                  <div class="post-card__author">
+                    <div class="post-card__avatar">JR</div>
+                    <span class="post-card__author-name">João Ricardo</span>
+                  </div>
+                  <button class="post-card__link" onclick="openArticle('holding')">
+                    Ler mais <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- POST 6 -->
+            <article class="post-card reveal reveal-delay-1" data-category="gestao" aria-label="Artigo: fluxo de caixa">
+              <div class="post-card__thumb">
+                <img
+                  src="assets/img/blog-caixa.jpg"
+                  alt="Fluxo de Caixa - Gestão Financeira"
+                  loading="lazy"
+                  class="post-card__thumb-img"
+                >
+                <div class="post-card__thumb-overlay"></div>
+                <span class="post-card__thumb-badge">Gestão</span>
+                <span class="post-card__thumb-read"><i class="fa-regular fa-clock"></i> 6 min</span>
+              </div>
+              <div class="post-card__body">
+                <div class="post-tags">
+                  <span class="post-tag post-tag--gestao">Gestão financeira</span>
+                </div>
+                <h3 class="post-card__title">Como montar um fluxo de caixa eficiente e nunca mais ser pego de surpresa
+                </h3>
+                <p class="post-card__excerpt">
+                  83% das empresas que fecham no primeiro ano tinham problemas com fluxo de caixa. Aprenda a montar,
+                  interpretar e usar o fluxo de caixa para blindar o seu negócio.
+                </p>
+                <div class="post-card__footer">
+                  <div class="post-card__author">
+                    <div class="post-card__avatar">CM</div>
+                    <span class="post-card__author-name">Carla Moura</span>
+                  </div>
+                  <button class="post-card__link" onclick="openArticle('fluxo')">
+                    Ler mais <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- POST 7 -->
+            <article class="post-card reveal reveal-delay-2" data-category="mei" aria-label="Artigo: MEI faturamento">
+              <div class="post-card__thumb">
+                <img
+                  src="assets/img/blog-mei2.jpg"
+                  alt="MEI Limite de Faturamento - Dinheiro e Crescimento"
+                  loading="lazy"
+                  class="post-card__thumb-img"
+                >
+                <div class="post-card__thumb-overlay"></div>
+                <span class="post-card__thumb-badge">MEI</span>
+                <span class="post-card__thumb-read"><i class="fa-regular fa-clock"></i> 4 min</span>
+              </div>
+              <div class="post-card__body">
+                <div class="post-tags">
+                  <span class="post-tag post-tag--mei">MEI</span>
+                </div>
+                <h3 class="post-card__title">MEI: o que fazer quando você está chegando no limite de faturamento</h3>
+                <p class="post-card__excerpt">
+                  Seu faturamento como MEI está se aproximando de R$ 81 mil? Saiba exatamente o que fazer para migrar
+                  sem perder dinheiro e sem cair na malha fina da Receita Federal.
+                </p>
+                <div class="post-card__footer">
+                  <div class="post-card__author">
+                    <div class="post-card__avatar">FS</div>
+                    <span class="post-card__author-name">Felipe Santos</span>
+                  </div>
+                  <button class="post-card__link" onclick="openArticle('mei-limite')">
+                    Ler mais <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+          </div><!-- /posts-grid -->
+
+          <!-- Paginação simbólica -->
+          <div style="display:flex;justify-content:center;gap:0.5rem;margin-top:2.5rem;" role="navigation"
+            aria-label="Paginação">
+            <button class="filter-btn active" aria-current="page">1</button>
+            <button class="filter-btn">2</button>
+            <button class="filter-btn">3</button>
+            <button class="filter-btn" style="gap:0.3rem;display:flex;align-items:center;">Próxima <i
+                class="fa-solid fa-chevron-right" style="font-size:0.7rem;"></i></button>
+          </div>
+
+        </div><!-- /blog-content -->
+
+        <!-- ── SIDEBAR ── -->
+        <aside class="blog-sidebar" aria-label="Barra lateral do blog">
+
+          <!-- Categorias -->
+          <div class="sidebar-widget">
+            <h2 class="sidebar-widget__title"><i class="fa-solid fa-folder-open"></i> Categorias</h2>
+            <div class="sidebar-categories">
+              <div class="sidebar-cat"><span style="display:flex;align-items:center;gap:0.5rem;"><i
+                    class="fa-solid fa-percent" style="color:var(--color-blue);width:16px;"></i>
+                  Tributário</span><span>8</span></div>
+              <div class="sidebar-cat"><span style="display:flex;align-items:center;gap:0.5rem;"><i
+                    class="fa-solid fa-building-circle-check" style="color:var(--color-green);width:16px;"></i> Abertura
+                  de empresa</span><span>5</span></div>
+              <div class="sidebar-cat"><span style="display:flex;align-items:center;gap:0.5rem;"><i
+                    class="fa-solid fa-chart-line" style="color:var(--color-gold);width:16px;"></i> Gestão
+                  financeira</span><span>4</span></div>
+              <div class="sidebar-cat"><span style="display:flex;align-items:center;gap:0.5rem;"><i
+                    class="fa-solid fa-store" style="color:#7A4B1A;width:16px;"></i> MEI & ME</span><span>4</span></div>
+              <div class="sidebar-cat"><span style="display:flex;align-items:center;gap:0.5rem;"><i
+                    class="fa-solid fa-chess" style="color:var(--color-navy);width:16px;"></i>
+                  Planejamento</span><span>3</span></div>
+            </div>
+          </div>
+
+          <!-- Mais lidos -->
+          <div class="sidebar-widget">
+            <h2 class="sidebar-widget__title"><i class="fa-solid fa-fire"></i> Mais lidos</h2>
+            <div class="popular-posts">
+              <div class="popular-post">
+                <div class="popular-post__num">1</div>
+                <div>
+                  <p class="popular-post__title">Como pagar menos imposto legalmente</p>
+                  <span class="popular-post__views"><i class="fa-regular fa-eye"></i> 1.240 leituras</span>
+                </div>
+              </div>
+              <div class="popular-post">
+                <div class="popular-post__num">2</div>
+                <div>
+                  <p class="popular-post__title">MEI ou ME: qual é o melhor para você?</p>
+                  <span class="popular-post__views"><i class="fa-regular fa-eye"></i> 980 leituras</span>
+                </div>
+              </div>
+              <div class="popular-post">
+                <div class="popular-post__num">3</div>
+                <div>
+                  <p class="popular-post__title">Passo a passo para abrir empresa em 2025</p>
+                  <span class="popular-post__views"><i class="fa-regular fa-eye"></i> 875 leituras</span>
+                </div>
+              </div>
+              <div class="popular-post">
+                <div class="popular-post__num">4</div>
+                <div>
+                  <p class="popular-post__title">Simples Nacional vs Lucro Presumido</p>
+                  <span class="popular-post__views"><i class="fa-regular fa-eye"></i> 720 leituras</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Newsletter widget -->
+          <div class="sidebar-widget sidebar-newsletter">
+            <div class="sidebar-newsletter__icon">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <h2 class="sidebar-widget__title"
+              style="justify-content:center;border:none;padding:0;margin-bottom:0.5rem;">Receba por e-mail</h2>
+            <p>Novos artigos e dicas fiscais toda semana, direto na sua caixa de entrada.</p>
+            <div class="sidebar-newsletter__form">
+              <input type="email" placeholder="seu@email.com" aria-label="Seu e-mail" />
+              <button class="btn btn--primary btn--sm" style="justify-content:center;">Assinar grátis</button>
+            </div>
+          </div>
+
+          <!-- Tags cloud -->
+          <div class="sidebar-widget">
+            <h2 class="sidebar-widget__title"><i class="fa-solid fa-tags"></i> Tags</h2>
+            <div class="tags-cloud">
+              <span class="tag-cloud-item">Imposto de Renda</span>
+              <span class="tag-cloud-item">CNPJ</span>
+              <span class="tag-cloud-item">Simples Nacional</span>
+              <span class="tag-cloud-item">MEI</span>
+              <span class="tag-cloud-item">Holding</span>
+              <span class="tag-cloud-item">Lucro Presumido</span>
+              <span class="tag-cloud-item">Pró-labore</span>
+              <span class="tag-cloud-item">eSocial</span>
+              <span class="tag-cloud-item">SPED</span>
+              <span class="tag-cloud-item">Certidão Negativa</span>
+              <span class="tag-cloud-item">DAS</span>
+            </div>
+          </div>
+
+          <!-- CTA sidebar -->
+          <div class="sidebar-widget sidebar-cta">
+            <h2 class="sidebar-widget__title"><i class="fa-solid fa-headset"></i> Fale com um especialista</h2>
+            <p class="sidebar-cta__text">Tem dúvidas sobre a sua situação fiscal? Nossa equipe atende de forma
+              personalizada e gratuita.</p>
+            <a href="index.html#contato" class="btn btn--gold btn--sm" style="width:100%;justify-content:center;">
+              <i class="fa-solid fa-comments"></i> Consulta gratuita
+            </a>
+          </div>
+
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ========================================
+         NEWSLETTER SECTION
+    ======================================== -->
+    <section class="newsletter-section" aria-label="Newsletter">
+      <div class="newsletter-section__inner">
+        <div class="newsletter-section__icon">
+          <i class="fa-solid fa-bell"></i>
+        </div>
+        <p class="section-tag">Newsletter gratuita</p>
+        <h2 class="section-title">Seja o empresário mais bem informado do seu setor</h2>
+        <p class="section-sub" style="margin-top:0.5rem;">
+          Mais de <strong>1.800 empresários</strong> já recebem nossas dicas semanais. Junte-se a eles — é grátis.
+        </p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Seu melhor e-mail" aria-label="E-mail para newsletter" />
+          <button class="btn btn--primary">Assinar</button>
+        </div>
+        <p class="newsletter-privacy">
+          <i class="fa-solid fa-lock"></i> Sem spam. Cancele quando quiser. Seus dados estão protegidos.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       RODAPÉ (idêntico ao index)
+  ======================================== -->
+  <footer class="footer" aria-label="Rodapé">
+    <div class="footer__top">
+      <div class="container footer__top-inner">
+        <div class="footer__brand">
+          <a href="index.html" class="logo logo--light" aria-label="Contábil Prime">
+            <span class="logo__icon"><i class="fa-solid fa-landmark"></i></span>
+            <span class="logo__text">Contábil<strong>Prime</strong></span>
+          </a>
+          <p class="footer__brand-desc">Contabilidade estratégica para empresas que buscam crescimento com segurança e
+            eficiência fiscal.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="WhatsApp" class="social-link social-link--wa"><i
+                class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <nav class="footer__nav" aria-label="Links rápidos">
+          <h4 class="footer__nav-title">Links rápidos</h4>
+          <ul>
+            <li><a href="index.html#sobre">Sobre nós</a></li>
+            <li><a href="index.html#servicos">Serviços</a></li>
+            <li><a href="index.html#diferenciais">Diferenciais</a></li>
+            <li><a href="index.html#depoimentos">Depoimentos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="index.html#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__nav" aria-label="Serviços">
+          <h4 class="footer__nav-title">Serviços</h4>
+          <ul>
+            <li><a href="index.html#servicos">Abertura de empresas</a></li>
+            <li><a href="index.html#servicos">Contabilidade empresarial</a></li>
+            <li><a href="index.html#servicos">Consultoria fiscal</a></li>
+            <li><a href="index.html#servicos">Planejamento tributário</a></li>
+            <li><a href="index.html#servicos">Regularização de CNPJ</a></li>
+          </ul>
+        </nav>
+        <div class="footer__contact">
+          <h4 class="footer__nav-title">Contato</h4>
+          <address>
+            <p><i class="fa-solid fa-location-dot"></i> Av. do Contorno, 1.234<br>Funcionários, BH/MG — 30110-000</p>
+            <p><i class="fa-solid fa-phone"></i> <a href="tel:+553133000000">(31) 3300-0000</a></p>
+            <p><i class="fa-solid fa-envelope"></i> <a
+                href="mailto:contato@contabilprime.com.br">contato@contabilprime.com.br</a></p>
+            <p><i class="fa-solid fa-clock"></i> Seg–Sex: 8h às 18h</p>
+          </address>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2024 Contábil Prime. Todos os direitos reservados.</p>
+        <p>CRC/MG — 123456/O-1 | Desenvolvido com <i class="fa-solid fa-heart" aria-label="amor"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/553133000000" class="whatsapp-float" target="_blank" rel="noopener noreferrer"
+    aria-label="Fale conosco pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float__tooltip">Fale conosco!</span>
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- ========================================
+       MODAIS DOS ARTIGOS
+  ======================================== -->
+
+  <!-- ARTIGO 1: Como pagar menos imposto -->
+  <div class="article-modal-overlay" id="modal-imposto" role="dialog" aria-modal="true"
+    aria-label="Artigo: Como pagar menos imposto">
+    <article class="article-modal">
+      <div class="article-modal__header">
+        <button class="article-modal__close" onclick="closeArticle('imposto')" aria-label="Fechar artigo"><i
+            class="fa-solid fa-xmark"></i></button>
+        <span class="article-modal__cat"><i class="fa-solid fa-tag"></i> Planejamento Tributário</span>
+        <h1 class="article-modal__title">Como pagar menos imposto legalmente: o guia completo para empresários</h1>
+        <div class="article-modal__meta">
+          <span><i class="fa-regular fa-calendar"></i> 15 jan. 2025</span>
+          <span><i class="fa-regular fa-clock"></i> 8 min de leitura</span>
+          <span><i class="fa-solid fa-user"></i> João Ricardo — Contador CRC</span>
+        </div>
+      </div>
+      <div class="article-modal__body">
+        <div class="article-content">
+          <p>Se você é empresário e sente que paga impostos demais, provavelmente está certo. Estudos do IBPT (Instituto
+            Brasileiro de Planejamento Tributário) apontam que as empresas brasileiras pagam, em média, <strong>33% do
+              faturamento em tributos</strong>. O problema é que boa parte desse valor é pago desnecessariamente.</p>
+
+          <div class="article-highlight">
+            <p><strong>Importante:</strong> pagar menos imposto legalmente é diferente de sonegação. O planejamento
+              tributário usa brechas e benefícios previstos na legislação — e é 100% legal.</p>
+          </div>
+
+          <h2>1. Escolha o regime tributário correto</h2>
+          <p>Essa é, de longe, a decisão que mais impacta quanto você paga de impostos. Os três regimes principais são:
+          </p>
+          <ul>
+            <li><strong>Simples Nacional:</strong> para empresas com faturamento até R$ 4,8 milhões/ano. Alíquota
+              unificada e progressiva.</li>
+            <li><strong>Lucro Presumido:</strong> presume uma margem de lucro e tributa sobre ela. Pode ser vantajoso
+              para prestadores de serviço com alta margem real.</li>
+            <li><strong>Lucro Real:</strong> tributa sobre o lucro efetivo. Ideal para empresas com margens apertadas ou
+              que têm muitas despesas dedutíveis.</li>
+          </ul>
+
+          <div class="article-tip">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>Muitas empresas no Simples Nacional pagariam menos no Lucro Presumido — e vice-versa. Faça uma simulação
+              anual com seu contador para garantir que está no regime ideal.</p>
+          </div>
+
+          <h2>2. Utilize créditos tributários não aproveitados</h2>
+          <p>Muitas empresas simplesmente não utilizam créditos de <strong>PIS, COFINS, ICMS e IPI</strong> que têm
+            direito. Esses créditos surgem de compras de insumos, equipamentos e serviços utilizados na produção ou
+            prestação de serviços.</p>
+          <p>Uma revisão fiscal dos últimos 5 anos pode revelar valores pagos a maior que podem ser restituídos ou
+            compensados com impostos futuros.</p>
+
+          <h2>3. Estruture corretamente a remuneração dos sócios</h2>
+          <p>A forma como os sócios retiram dinheiro da empresa tem impacto tributário enorme. A combinação ideal entre
+            <strong>pró-labore e distribuição de lucros</strong> pode reduzir significativamente a carga de INSS e IR.
+          </p>
+
+          <h2>4. Crie uma holding patrimonial</h2>
+          <p>Para empresários com patrimônio relevante ou múltiplos negócios, a criação de uma holding pode reduzir
+            impostos na distribuição de lucros, no planejamento sucessório e na proteção patrimonial.</p>
+
+          <h2>Conclusão</h2>
+          <p>O planejamento tributário não é um luxo — é uma necessidade para qualquer empresa que queira ser
+            competitiva. Os empresários que crescem mais rapidamente são exatamente os que pagam menos impostos
+            legalmente e reinvestem essa economia no negócio.</p>
+        </div>
+      </div>
+      <div class="article-modal__footer">
+        <p>Gostou do conteúdo? <strong>Compartilhe com outros empresários.</strong></p>
+        <a href="index.html#contato" class="btn btn--primary btn--sm">Quero consultoria gratuita <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </article>
+  </div>
+
+  <!-- ARTIGO 2: MEI ou ME -->
+  <div class="article-modal-overlay" id="modal-mei" role="dialog" aria-modal="true" aria-label="Artigo: MEI ou ME">
+    <article class="article-modal">
+      <div class="article-modal__header">
+        <button class="article-modal__close" onclick="closeArticle('mei')" aria-label="Fechar artigo"><i
+            class="fa-solid fa-xmark"></i></button>
+        <span class="article-modal__cat"><i class="fa-solid fa-tag"></i> MEI & ME</span>
+        <h1 class="article-modal__title">MEI ou ME: qual é o melhor formato para o seu negócio?</h1>
+        <div class="article-modal__meta">
+          <span><i class="fa-regular fa-calendar"></i> 08 jan. 2025</span>
+          <span><i class="fa-regular fa-clock"></i> 6 min de leitura</span>
+          <span><i class="fa-solid fa-user"></i> João Ricardo — Contador CRC</span>
+        </div>
+      </div>
+      <div class="article-modal__body">
+        <div class="article-content">
+          <p>Uma das dúvidas mais comuns de quem está começando um negócio é: <strong>devo abrir como MEI ou como
+              ME?</strong> A escolha certa pode economizar milhares de reais por ano e evitar problemas com a Receita
+            Federal.</p>
+
+          <h2>O que é MEI?</h2>
+          <p>O Microempreendedor Individual (MEI) é um formato simplificado para quem fatura até <strong>R$ 81.000 por
+              ano</strong> (R$ 6.750/mês). O MEI paga um valor fixo mensal de tributos (DAS), que gira em torno de R$ 70
+            a R$ 80, dependendo da atividade.</p>
+          <ul>
+            <li>Faturamento máximo: R$ 81.000/ano</li>
+            <li>Máximo 1 funcionário contratado</li>
+            <li>Atividades permitidas: lista específica da Receita Federal</li>
+            <li>Impostos: valor fixo mensal (DAS)</li>
+          </ul>
+
+          <h2>O que é ME?</h2>
+          <p>A Microempresa (ME) abrange negócios com faturamento de até <strong>R$ 360.000 por ano</strong>. Pode ter
+            mais funcionários, mais sócios e exercer uma gama maior de atividades.</p>
+          <ul>
+            <li>Faturamento máximo: R$ 360.000/ano</li>
+            <li>Sem limite de funcionários</li>
+            <li>Pode ter sócios</li>
+            <li>Tributação pelo Simples Nacional</li>
+          </ul>
+
+          <div class="article-highlight">
+            <p><strong>Regra prática:</strong> se você fatura mais de R$ 6.750/mês com consistência, ou precisa de mais
+              de um funcionário, o MEI já não é suficiente para você.</p>
+          </div>
+
+          <h2>Quando migrar do MEI para ME?</h2>
+          <p>Você deve considerar a migração quando:</p>
+          <ul>
+            <li>Seu faturamento está se aproximando de R$ 81.000/ano</li>
+            <li>Precisa contratar mais funcionários</li>
+            <li>Quer ter sócios no negócio</li>
+            <li>Sua atividade não está na lista do MEI</li>
+            <li>Precisa emitir nota fiscal para outras empresas com mais credibilidade</li>
+          </ul>
+
+          <div class="article-tip">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>A migração do MEI para ME deve ser planejada com antecedência. Não espere ultrapassar o limite para agir
+              — faça a transição de forma organizada com apoio de um contador.</p>
+          </div>
+
+          <h2>Conclusão</h2>
+          <p>Não existe um formato universalmente melhor — existe o formato certo para o seu momento. O MEI é perfeito
+            para quem está começando e tem faturamento baixo. À medida que o negócio cresce, a ME oferece mais
+            estrutura, mais credibilidade e mais possibilidades.</p>
+        </div>
+      </div>
+      <div class="article-modal__footer">
+        <p>Precisa de ajuda para escolher o formato ideal? <strong>Fale com nossos especialistas.</strong></p>
+        <a href="index.html#contato" class="btn btn--primary btn--sm">Consultoria gratuita <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </article>
+  </div>
+
+  <!-- ARTIGO 3: Abrir empresa -->
+  <div class="article-modal-overlay" id="modal-abertura" role="dialog" aria-modal="true"
+    aria-label="Artigo: Abrir empresa">
+    <article class="article-modal">
+      <div class="article-modal__header">
+        <button class="article-modal__close" onclick="closeArticle('abertura')" aria-label="Fechar artigo"><i
+            class="fa-solid fa-xmark"></i></button>
+        <span class="article-modal__cat"><i class="fa-solid fa-tag"></i> Abertura de Empresa</span>
+        <h1 class="article-modal__title">Passo a passo para abrir empresa em 2025: tudo que você precisa saber</h1>
+        <div class="article-modal__meta">
+          <span><i class="fa-regular fa-calendar"></i> 02 jan. 2025</span>
+          <span><i class="fa-regular fa-clock"></i> 7 min de leitura</span>
+          <span><i class="fa-solid fa-user"></i> Carla Moura — Consultora Societária</span>
+        </div>
+      </div>
+      <div class="article-modal__body">
+        <div class="article-content">
+          <p>Abrir uma empresa pode parecer um processo burocrático e complicado, mas com o roteiro certo e um bom
+            contador ao seu lado, é possível ter seu CNPJ ativo em poucos dias. Veja o passo a passo completo.</p>
+
+          <h2>Etapa 1 — Defina o tipo de empresa</h2>
+          <p>O primeiro passo é escolher o tipo jurídico da empresa. As opções mais comuns para pequenos e médios
+            negócios são:</p>
+          <ul>
+            <li><strong>MEI</strong> — para faturamento até R$ 81 mil/ano e atividade permitida</li>
+            <li><strong>EIRELI / SLU</strong> — empresa individual com responsabilidade limitada</li>
+            <li><strong>LTDA</strong> — sociedade limitada, ideal quando há sócios</li>
+          </ul>
+
+          <h2>Etapa 2 — Escolha o CNAE correto</h2>
+          <p>O CNAE (Classificação Nacional de Atividades Econômicas) define o que sua empresa pode fazer. Escolher o
+            CNAE errado pode gerar problemas fiscais, tributários e até impossibilidade de emitir nota fiscal.</p>
+
+          <div class="article-tip">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>Você pode ter mais de um CNAE. É comum ter uma atividade principal e várias secundárias para cobrir todas
+              as frentes do seu negócio.</p>
+          </div>
+
+          <h2>Etapa 3 — Registro na Junta Comercial</h2>
+          <p>Com o contrato social elaborado, é hora de registrar a empresa na <strong>Junta Comercial do seu
+              estado</strong>. Hoje esse processo pode ser feito digitalmente em muitos estados.</p>
+
+          <h2>Etapa 4 — Obtenção do CNPJ</h2>
+          <p>Após o registro na Junta, a Receita Federal emite o CNPJ automaticamente. O processo geralmente leva de 1 a
+            3 dias úteis.</p>
+
+          <h2>Etapa 5 — Inscrição Estadual e Municipal</h2>
+          <p>Dependendo da atividade, você precisará de:</p>
+          <ul>
+            <li><strong>Inscrição Estadual</strong> — para empresas que vendem produtos físicos (ICMS)</li>
+            <li><strong>Inscrição Municipal / Alvará</strong> — para prestadores de serviços (ISS)</li>
+          </ul>
+
+          <h2>Etapa 6 — Alvará de funcionamento</h2>
+          <p>Para funcionar legalmente, sua empresa precisa do Alvará de Funcionamento emitido pela prefeitura. O
+            processo varia por município.</p>
+
+          <h2>Etapa 7 — Escolha do regime tributário</h2>
+          <p>Essa decisão precisa ser tomada no ato da abertura e impacta diretamente quanto você vai pagar de impostos
+            ao longo do ano. É fundamental fazer uma simulação com seu contador antes de definir.</p>
+
+          <div class="article-highlight">
+            <p><strong>Com a Contábil Prime,</strong> cuidamos de todo esse processo por você. Da escolha do CNAE à
+              emissão do alvará — em até 72 horas úteis.</p>
+          </div>
+        </div>
+      </div>
+      <div class="article-modal__footer">
+        <p>Quer abrir sua empresa com segurança? <strong>Nosso time cuida de tudo.</strong></p>
+        <a href="index.html#contato" class="btn btn--primary btn--sm">Abrir minha empresa <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </article>
+  </div>
+
+  <!-- Modal genérico para outros posts -->
+  <div class="article-modal-overlay" id="modal-generic" role="dialog" aria-modal="true" aria-label="Artigo">
+    <article class="article-modal">
+      <div class="article-modal__header">
+        <button class="article-modal__close" onclick="closeArticle('generic')" aria-label="Fechar artigo"><i
+            class="fa-solid fa-xmark"></i></button>
+        <span class="article-modal__cat" id="generic-cat"></span>
+        <h1 class="article-modal__title" id="generic-title"></h1>
+        <div class="article-modal__meta">
+          <span><i class="fa-regular fa-calendar"></i> Jan. 2025</span>
+          <span><i class="fa-regular fa-clock"></i> 6 min de leitura</span>
+        </div>
+      </div>
+      <div class="article-modal__body">
+        <div class="article-content" id="generic-content"></div>
+      </div>
+      <div class="article-modal__footer">
+        <p>Precisa de ajuda com esse tema? <strong>Fale com nossos especialistas.</strong></p>
+        <a href="index.html#contato" class="btn btn--primary btn--sm">Consultoria gratuita <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </article>
+  </div>
+
+  <!-- Scripts: global + exclusivo do blog -->
+  <script src="assets/js/script.js"></script>
+  <script src="assets/js/blog.js"></script>
+</body>
+
+</html>
